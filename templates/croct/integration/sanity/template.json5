@@ -245,7 +245,8 @@
         "extract",
         "--enforce-required-fields",
         "--path",
-        "../sanity.schema.json"
+        "../sanity.schema.json",
+        "--force"
       ]
     },
     {

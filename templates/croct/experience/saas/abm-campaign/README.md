@@ -9,7 +9,7 @@ content with the visitor’s interests, creating a seamless and consistent journ
 
 > [!IMPORTANT]
 > Data enrichment tools
-> If you use tools like [Clearbit](/templates/use-case/saas/clearbit), [Demandbase](/templates/use-case/saas/demandbase), 
+> If you use tools like [Demandbase](/templates/use-case/saas/demandbase), 
 [ZoomInfo](/templates/use-case/saas/zoominfo), or [6sense](/templates/use-case/saas/6sense) to infer firmographic data, 
 you can use it to reach users who visit the website organically.
 

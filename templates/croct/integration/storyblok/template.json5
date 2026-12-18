@@ -19,7 +19,6 @@
     "relatedTemplates": [
       "integration/cms/storyblok-6sense",
       "integration/cms/storyblok-ab-testing",
-      "integration/cms/storyblok-clearbit",
       "integration/cms/storyblok-demandbase",
       "integration/cms/storyblok-personalization",
       "integration/cms/storyblok-zoominfo"

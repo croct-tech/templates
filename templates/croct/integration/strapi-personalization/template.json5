@@ -27,7 +27,6 @@
       "integration/cms/strapi",
       "integration/cms/strapi-6sense",
       "integration/cms/strapi-ab-testing",
-      "integration/cms/strapi-clearbit",
       "integration/cms/strapi-demandbase",
       "integration/cms/strapi-zoominfo"
     ]

@@ -23,7 +23,6 @@
       "interface/component/announcement-bar",
       "use-case/saas/6sense",
       "use-case/saas/abm-campaign",
-      "use-case/saas/clearbit",
       "use-case/saas/demandbase"
     ]
   },

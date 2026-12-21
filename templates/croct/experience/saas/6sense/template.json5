@@ -22,7 +22,6 @@
       "integration/data-enrichment/6sense",
       "interface/component/announcement-bar",
       "use-case/saas/abm-campaign",
-      "use-case/saas/clearbit",
       "use-case/saas/demandbase",
       "use-case/saas/zoominfo"
     ]
